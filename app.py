@@ -1,5 +1,5 @@
 import os, time
-from flask import Flask, jsonify
+from flask import Flask, jsonify, request
 import psycopg2
 
 app = Flask(__name__)
@@ -38,6 +38,18 @@ def list_menu():
     cur.close()
     conn.close()
     return jsonify(rows)
+
+@app.route("/menu", methods=["POST"])
+def add_menu_item():
+    data = request.get_json()
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute("INSERT INTO menu (name, price) VALUES (%s, %s) RETURNING id", (data["name"], data["price"]))
+    new_id = cur.fetchone()[0]
+    conn.commit()
+    cur.close()
+    conn.close()
+    return jsonify(id=new_id, name=data["name"], price=data["price"]), 201
 
 init_db()
 
