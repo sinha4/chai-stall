@@ -1,0 +1,510 @@
+    ✓ SBOM of image already cached, 132 packages indexed
+    ✗ Detected 16 vulnerable packages with a total of 67 vulnerabilities
+
+
+## Overview
+
+                   │           Analyzed Image           
+───────────────────┼────────────────────────────────────
+ Target            │  shambhavi4/chai-stall:1.0         
+   digest          │  0dff0a139ad3                      
+   platform        │ linux/amd64                        
+   vulnerabilities │    2C     7H    15M    42L     1?  
+   size            │ 59 MB                              
+   packages        │ 132                                
+
+
+## Packages and Vulnerabilities
+
+   2C     1H     4M     1L  perl 5.40.1-6+deb13u1
+pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ CRITICAL CVE-2026-151128 — Debian
+      Advisory: CVE-2026-151128
+      https://scout.docker.com/v/CVE-2026-151128?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ CRITICAL CVE-2026-151129 — Debian
+      Advisory: CVE-2026-151129
+      https://scout.docker.com/v/CVE-2026-151129?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ HIGH CVE-2026-148636 — Debian
+      Advisory: CVE-2026-148636
+      https://scout.docker.com/v/CVE-2026-148636?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-139842 — Debian
+      Advisory: CVE-2026-139842
+      https://scout.docker.com/v/CVE-2026-139842?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-139845 — Debian
+      Advisory: CVE-2026-139845
+      https://scout.docker.com/v/CVE-2026-139845?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-139843 — Debian
+      Advisory: CVE-2026-139843
+      https://scout.docker.com/v/CVE-2026-139843?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ MEDIUM CVE-2026-139841 — Debian
+      Advisory: CVE-2026-139841
+      https://scout.docker.com/v/CVE-2026-139841?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2011-4116 — Debian
+      Advisory: CVE-2011-4116
+      https://scout.docker.com/v/CVE-2011-4116?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     3H     1M    10L  openssl 3.5.9-1~deb13u1
+pkg:deb/debian/openssl@3.5.9-1~deb13u1?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ HIGH CVE-2026-107493 — Debian
+      Advisory: CVE-2026-107493
+      https://scout.docker.com/v/CVE-2026-107493?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ HIGH CVE-2026-84786 — Debian
+      Advisory: CVE-2026-84786
+      https://scout.docker.com/v/CVE-2026-84786?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ HIGH CVE-2026-107496 — Debian
+      Advisory: CVE-2026-107496
+      https://scout.docker.com/v/CVE-2026-107496?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ MEDIUM CVE-2026-120666 — Debian
+      Advisory: CVE-2026-120666
+      https://scout.docker.com/v/CVE-2026-120666?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-95692 — Debian
+      Advisory: CVE-2026-95692
+      https://scout.docker.com/v/CVE-2026-95692?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-95691 — Debian
+      Advisory: CVE-2026-95691
+      https://scout.docker.com/v/CVE-2026-95691?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-88823 — Debian
+      Advisory: CVE-2026-88823
+      https://scout.docker.com/v/CVE-2026-88823?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-88822 — Debian
+      Advisory: CVE-2026-88822
+      https://scout.docker.com/v/CVE-2026-88822?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-84785 — Debian
+      Advisory: CVE-2026-84785
+      https://scout.docker.com/v/CVE-2026-84785?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-35190 — Debian
+      Advisory: CVE-2026-35190
+      https://scout.docker.com/v/CVE-2026-35190?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-124709 — Debian
+      Advisory: CVE-2026-124709
+      https://scout.docker.com/v/CVE-2026-124709?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-121482 — Debian
+      Advisory: CVE-2026-121482
+      https://scout.docker.com/v/CVE-2026-121482?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2026-107494 — Debian
+      Advisory: CVE-2026-107494
+      https://scout.docker.com/v/CVE-2026-107494?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3C3.5.10-1%7Edeb13u1
+      Affected range : <3.5.10-1~deb13u1 
+      Fixed version  : 3.5.10-1~deb13u1  
+    
+    ✗ LOW CVE-2010-0928 — Debian
+      Advisory: CVE-2010-0928
+      https://scout.docker.com/v/CVE-2010-0928?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D3.2.1-3
+      Affected range : >=3.2.1-3 
+      Fixed version  : not fixed 
+    
+
+   0C     2H     4M     9L  glibc 2.41-12+deb13u5
+pkg:deb/debian/glibc@2.41-12%2Bdeb13u5?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ HIGH CVE-2026-136270 — Debian
+      Advisory: CVE-2026-136270
+      https://scout.docker.com/v/CVE-2026-136270?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ HIGH CVE-2026-84243 — Debian
+      Advisory: CVE-2026-84243
+      https://scout.docker.com/v/CVE-2026-84243?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ MEDIUM CVE-2026-124024 — Debian
+      Advisory: CVE-2026-124024
+      https://scout.docker.com/v/CVE-2026-124024?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ MEDIUM CVE-2026-121758 — Debian
+      Advisory: CVE-2026-121758
+      https://scout.docker.com/v/CVE-2026-121758?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ MEDIUM CVE-2026-121757 — Debian
+      Advisory: CVE-2026-121757
+      https://scout.docker.com/v/CVE-2026-121757?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ MEDIUM CVE-2026-115819 — Debian
+      Advisory: CVE-2026-115819
+      https://scout.docker.com/v/CVE-2026-115819?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ LOW CVE-2026-126765 — Debian
+      Advisory: CVE-2026-126765
+      https://scout.docker.com/v/CVE-2026-126765?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ LOW CVE-2026-100290 — Debian
+      Advisory: CVE-2026-100290
+      https://scout.docker.com/v/CVE-2026-100290?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3C2.41-12%2Bdeb13u6
+      Affected range : <2.41-12+deb13u6 
+      Fixed version  : 2.41-12+deb13u6  
+    
+    ✗ LOW CVE-2019-9192 — Debian
+      Advisory: CVE-2019-9192
+      https://scout.docker.com/v/CVE-2019-9192?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010025 — Debian
+      Advisory: CVE-2019-1010025
+      https://scout.docker.com/v/CVE-2019-1010025?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010024 — Debian
+      Advisory: CVE-2019-1010024
+      https://scout.docker.com/v/CVE-2019-1010024?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010023 — Debian
+      Advisory: CVE-2019-1010023
+      https://scout.docker.com/v/CVE-2019-1010023?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2019-1010022 — Debian
+      Advisory: CVE-2019-1010022
+      https://scout.docker.com/v/CVE-2019-1010022?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2018-20796 — Debian
+      Advisory: CVE-2018-20796
+      https://scout.docker.com/v/CVE-2018-20796?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2010-4756 — Debian
+      Advisory: CVE-2010-4756
+      https://scout.docker.com/v/CVE-2010-4756?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     1H     0M     2L  shadow 1:4.17.4-2
+pkg:deb/debian/shadow@1%3A4.17.4-2?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ HIGH CVE-2026-150246 — Debian
+      Advisory: CVE-2026-150246
+      https://scout.docker.com/v/CVE-2026-150246?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=13&vr=%3C1%3A4.17.5-0%2Bdeb13u1
+      Affected range : <1:4.17.5-0+deb13u1 
+      Fixed version  : 1:4.17.5-0+deb13u1  
+    
+    ✗ LOW CVE-2026-135901 — Debian
+      Advisory: CVE-2026-135901
+      https://scout.docker.com/v/CVE-2026-135901?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=13&vr=%3C1%3A4.17.4-2%2Bdeb13u1
+      Affected range : <1:4.17.4-2+deb13u1 
+      Fixed version  : 1:4.17.4-2+deb13u1  
+    
+    ✗ LOW CVE-2007-5686 — Debian
+      Advisory: CVE-2007-5686
+      https://scout.docker.com/v/CVE-2007-5686?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     5M     1L  pip 25.0.1
+pkg:pypi/pip@25.0.1
+
+    ✗ MEDIUM CVE-2025-8869 — GitHub [Improper Link Resolution Before File Access ('Link Following')]
+      Advisory: GHSA-4xh5-x5gv-qwph
+      https://scout.docker.com/v/CVE-2025-8869?s=github&n=pip&t=pypi&vr=%3C%3D25.2
+      Affected range : <=25.2                                                          
+      Fixed version  : 25.3                                                            
+      CVSS Score     : 5.9                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-13346 — GitHub [Absolute Path Traversal]
+      Advisory: GHSA-qwm4-qh6w-59xr
+      https://scout.docker.com/v/CVE-2026-13346?s=github&n=pip&t=pypi&vr=%3C26.2.0
+      Affected range : <26.2.0                                                         
+      Fixed version  : 26.2.0                                                          
+      CVSS Score     : 5.6                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-6357 — GitHub [Inclusion of Functionality from Untrusted Control Sphere]
+      Advisory: GHSA-jp4c-xjxw-mgf9
+      https://scout.docker.com/v/CVE-2026-6357?s=github&n=pip&t=pypi&vr=%3C26.1
+      Affected range : <26.1                                                           
+      Fixed version  : 26.1                                                            
+      CVSS Score     : 5.3                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-3219 — GitHub [Unrestricted Upload of File with Dangerous Type]
+      Advisory: GHSA-58qw-9mgm-455v
+      https://scout.docker.com/v/CVE-2026-3219?s=github&n=pip&t=pypi&vr=%3C%3D26.0.1
+      Affected range : <=26.0.1                                                        
+      Fixed version  : 26.1                                                            
+      CVSS Score     : 4.6                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ MEDIUM CVE-2026-8643 — GitHub [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      Advisory: GHSA-wf93-45jw-7689
+      https://scout.docker.com/v/CVE-2026-8643?s=github&n=pip&t=pypi&vr=%3C26.1.2
+      Affected range : <26.1.2                                                         
+      Fixed version  : 26.1.2                                                          
+      CVSS Score     : 4.1                                                             
+      CVSS Vector    : CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N 
+    
+    ✗ LOW CVE-2026-1703 — GitHub [Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')]
+      Advisory: GHSA-6vgw-5pg2-w6jp
+      https://scout.docker.com/v/CVE-2026-1703?s=github&n=pip&t=pypi&vr=%3C26.0
+      Affected range : <26.0                                                           
+      Fixed version  : 26.0                                                            
+      CVSS Score     : 2.0                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N 
+    
+
+   0C     0H     1M     1L  tar 1.35+dfsg-3.1
+pkg:deb/debian/tar@1.35%2Bdfsg-3.1?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ MEDIUM CVE-2025-45582 — Debian
+      Advisory: CVE-2025-45582
+      https://scout.docker.com/v/CVE-2025-45582?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D1.35%2Bdfsg-3.1
+      Affected range : >=1.35+dfsg-3.1 
+      Fixed version  : not fixed       
+    
+    ✗ LOW CVE-2005-2541 — Debian
+      Advisory: CVE-2005-2541
+      https://scout.docker.com/v/CVE-2005-2541?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     4L  coreutils 9.7-3
+pkg:deb/debian/coreutils@9.7-3?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2026-56392 — Debian
+      Advisory: CVE-2026-56392
+      https://scout.docker.com/v/CVE-2026-56392?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-56391 — Debian
+      Advisory: CVE-2026-56391
+      https://scout.docker.com/v/CVE-2026-56391?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2025-5278 — Debian
+      Advisory: CVE-2025-5278
+      https://scout.docker.com/v/CVE-2025-5278?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2017-18018 — Debian
+      Advisory: CVE-2017-18018
+      https://scout.docker.com/v/CVE-2017-18018?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     4L  systemd 257.13-1~deb13u1
+pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2023-31439 — Debian
+      Advisory: CVE-2023-31439
+      https://scout.docker.com/v/CVE-2023-31439?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-31438 — Debian
+      Advisory: CVE-2023-31438
+      https://scout.docker.com/v/CVE-2023-31438?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2023-31437 — Debian
+      Advisory: CVE-2023-31437
+      https://scout.docker.com/v/CVE-2023-31437?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2013-4392 — Debian
+      Advisory: CVE-2013-4392
+      https://scout.docker.com/v/CVE-2013-4392?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L     1?  sqlite3 3.46.1-7+deb13u2
+pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2025-70873 — Debian
+      Advisory: CVE-2025-70873
+      https://scout.docker.com/v/CVE-2025-70873?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2021-45346 — Debian
+      Advisory: CVE-2021-45346
+      https://scout.docker.com/v/CVE-2021-45346?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ UNSPECIFIED CVE-2026-152923 — Debian
+      Advisory: CVE-2026-152923
+      https://scout.docker.com/v/CVE-2026-152923?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     2L  dash 0.5.12-12
+pkg:deb/debian/dash@0.5.12-12?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2026-102474 — Debian
+      Advisory: CVE-2026-102474
+      https://scout.docker.com/v/CVE-2026-102474?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+    ✗ LOW CVE-2026-102473 — Debian
+      Advisory: CVE-2026-102473
+      https://scout.docker.com/v/CVE-2026-102473?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  flask 3.0.3
+pkg:pypi/flask@3.0.3
+
+    ✗ LOW CVE-2026-27205 — GitHub [Use of Cache Containing Sensitive Information]
+      Advisory: GHSA-68rp-wp8r-4726
+      https://scout.docker.com/v/CVE-2026-27205?s=github&n=flask&t=pypi&vr=%3C3.1.3
+      Affected range : <3.1.3                                                          
+      Fixed version  : 3.1.3                                                           
+      CVSS Score     : 2.3                                                             
+      CVSS Vector    : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N 
+    
+
+   0C     0H     0M     1L  util-linux 2.41.5-0+deb13u1
+pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2022-0563 — Debian
+      Advisory: CVE-2022-0563
+      https://scout.docker.com/v/CVE-2022-0563?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  diffutils 1:3.10-4
+pkg:deb/debian/diffutils@1%3A3.10-4?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2026-53910 — Debian
+      Advisory: CVE-2026-53910
+      https://scout.docker.com/v/CVE-2026-53910?s=debian&n=diffutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  apt 3.0.4
+pkg:deb/debian/apt@3.0.4?arch=amd64&os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2011-3374 — Debian
+      Advisory: CVE-2011-3374
+      https://scout.docker.com/v/CVE-2011-3374?s=debian&n=apt&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  pam 1.7.0-5
+pkg:deb/debian/pam@1.7.0-5?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2026-137898 — Debian
+      Advisory: CVE-2026-137898
+      https://scout.docker.com/v/CVE-2026-137898?s=debian&n=pam&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0
+      Affected range : >0        
+      Fixed version  : not fixed 
+    
+
+   0C     0H     0M     1L  libzstd 1.5.7+dfsg-1
+pkg:deb/debian/libzstd@1.5.7%2Bdfsg-1?os_distro=trixie&os_name=debian&os_version=13
+
+    ✗ LOW CVE-2026-124851 — Debian
+      Advisory: CVE-2026-124851
+      https://scout.docker.com/v/CVE-2026-124851?s=debian&n=libzstd&ns=debian&t=deb&osn=debian&osv=13&vr=%3C1.5.7%2Bdfsg-1%2Bdeb13u1
+      Affected range : <1.5.7+dfsg-1+deb13u1 
+      Fixed version  : 1.5.7+dfsg-1+deb13u1  
+    
+
+
+67 vulnerabilities found in 16 packages
+  CRITICAL     2  
+  HIGH         7  
+  MEDIUM       15 
+  LOW          42 
+  UNSPECIFIED  1  
+
+
+What's next:
+    View base image update recommendations → docker scout recommendations shambhavi4/chai-stall:1.0
+

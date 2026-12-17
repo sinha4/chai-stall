@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: chai-db
+    environment:
+      POSTGRES_DB: chaistall
+      POSTGRES_USER: chai
+      POSTGRES_PASSWORD: chaipass
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - chai-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chai -d chaistall"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    image: shambhavi4/chai-stall:1.0
+    container_name: chai-web
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: db
+      DB_NAME: chaistall
+      DB_USER: chai
+      DB_PASSWORD: chaipass
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - chai-net
+
+volumes:
+  pgdata:
+
+networks:
+  chai-net:
